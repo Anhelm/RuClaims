@@ -1,0 +1,13 @@
+[package]
+name = "ruclaims"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Territory claims for Horizon: craft a claim block, place it to claim a configurable area, protect it, manage members with /rucl. Permissions via the Horizon permission service."
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

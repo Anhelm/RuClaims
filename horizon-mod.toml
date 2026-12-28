@@ -1,0 +1,13 @@
+id = "ruclaims"
+name = "RuClaims"
+version = "0.1.0"
+description = "Territory claims for Horizon: craft a claim block, place it to claim a configurable area, protect it, manage members with /rucl. Permissions via the Horizon permission service."
+authors = ["Anhelm"]
+license = "MIT"
+
+api = "0.2"
+
+[native]
+game = "26.4.1"
+horizon = "32847fd831fbc510add5a2596e3350a8df2d0790"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

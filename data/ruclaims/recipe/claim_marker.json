@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "ruclaims",
+  "pattern": [
+    "GGG",
+    "GDG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "minecraft:gold_block",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "ruclaims_claim": 1
+      }
+    }
+  }
+}
