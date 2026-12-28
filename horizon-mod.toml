@@ -1,17 +1,16 @@
 id = "ruclaims"
-name = "RuClaims"
+name = "ruclaims"
 version = "0.1.0"
 description = "Territory claims for Horizon: craft a claim block, place it to claim a configurable area, protect it, manage members with /rucl. Permissions via the Horizon permission service."
 authors = ["Anhelm"]
 license = "MIT"
+license_url = "https://github.com/Anhelm/ruclaims/blob/main/LICENSE"
+homepage = "https://github.com/Anhelm/ruclaims"
+issues = "https://github.com/Anhelm/ruclaims/issues"
 
 api = "0.2"
 side = "both"
 capabilities = ["registries"]
-license_url = "https://github.com/Anhelm/RuClaims/blob/main/LICENSE"
-homepage = "https://github.com/Anhelm/RuClaims"
-issues = "https://github.com/Anhelm/RuClaims/issues"
-side = "both"
 
 [native]
 game = "26.4.1"
